@@ -1,0 +1,3 @@
+kustomize:
+  images:
+  - 293222827824.dkr.ecr.us-east-1.amazonaws.com/nikkaushal/app-lesson-268:v0.1.2
